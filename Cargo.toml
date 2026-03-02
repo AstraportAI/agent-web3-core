@@ -1,0 +1,16 @@
+[package]
+name = "agent-web3-core"
+version = "0.1.0"
+edition = "2021"
+authors = ["OpenSourseX <noreply@example.com>"]
+description = "Rust simulation engine and smart contract primitives for Agent-Web3 in the Stellar ecosystem."
+homepage = "https://github.com/OpenSourseX/StellarAgent-core"
+repository = "https://github.com/OpenSourseX/StellarAgent-core"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+
+# blockchain crates can be added later (ethers, substrate, etc.)
